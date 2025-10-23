@@ -1,0 +1,30 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    color: #333;
+    padding: 40px;
+
+}
+
+
+h1 {
+    font-size: 3em;
+    text-align: center;
+    color: #ff6f61;
+  
+}
+
+h2 {
+    font-size: 2em;
+    color: #ff8c42;
+    margin: 25px 0 15px 0;
+    text-align: left;
+}
+
+
+p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #444;
+}
+
